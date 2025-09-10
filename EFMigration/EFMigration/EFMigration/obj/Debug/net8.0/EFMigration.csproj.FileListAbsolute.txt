@@ -1,0 +1,6 @@
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.csproj.AssemblyReference.cache
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.GeneratedMSBuildEditorConfig.editorconfig
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.AssemblyInfoInputs.cache
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.AssemblyInfo.cs
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.csproj.CoreCompileInputs.cache
+D:\aula\EFMigration\EFMigration\EFMigration\obj\Debug\net8.0\EFMigration.sourcelink.json
